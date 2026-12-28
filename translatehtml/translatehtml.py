@@ -61,7 +61,7 @@ def translate_html(underlying_translation, html):
         html (str): An HTML string
 
     Returns:
-        str: Translated HTML string
+        BeautifulSoup: Translated HTML tree. Use str(result) to serialize it.
     """
     soup = BeautifulSoup(html, "html.parser")
     itag = itag_of_soup(soup)
